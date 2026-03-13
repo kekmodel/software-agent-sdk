@@ -38,6 +38,9 @@ dev = [
     "streamlit>=1.49.1",
     "pytest-timeout>=2.4.0",
     "griffe[pypi]>=2.0.0",
+    "ipykernel>=7.2.0",
+    "ipywidgets>=8.1.8",
+    "debugpy>=1.8.20",
 ]
 
 # Ruff configuration
